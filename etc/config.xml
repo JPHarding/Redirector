@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<config>
+    <modules>
+        <JP_Redirector>
+            <version>0.1.0</version>
+        </JP_Redirector>
+    </modules>
+    <global>
+        <models>
+            <catalog>
+                <rewrite>
+                    <url>JP_Redirector_Model_Url</url>
+                </rewrite>
+            </catalog>
+        </models>
+    </global>
+</config>
